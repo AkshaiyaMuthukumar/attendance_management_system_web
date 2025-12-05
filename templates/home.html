@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="hero">
+  <div class="hero-content fade-in">
+    <h1>Welcome to Attendance Management System</h1>
+    <p>Manage student attendance easily and efficiently with a modern dashboard.</p>
+    <a href="{{ url_for('add_student') }}" class="btn btn-primary mt-3 ">Get Started</a>
+  </div>
+</div>
+{% endblock %}

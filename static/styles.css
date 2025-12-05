@@ -1,0 +1,253 @@
+/* ================================
+   GOOGLE FONT IMPORT
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* ================================
+   GLOBAL STYLES
+================================ */
+body {
+  background: linear-gradient(135deg, #ebe5e5 0%, #ccc6c6 100%);
+  font-family: "Poppins", sans-serif;
+  color: #f5f5f5;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  
+}
+
+/* ================================
+   HERO / HOME PAGE
+================================ */
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1500&q=80");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #ffffff;
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(18, 18, 18, 0.8);
+  backdrop-filter: blur(3px);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 750px;
+  animation: fadeInUp 1s ease-in-out;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #e63946; /* Red heading */
+}
+
+.hero p {
+  font-size: 1.2rem;
+  color: #ffffff;
+}
+
+/* ================================
+   NAVBAR
+================================ */
+.navbar {
+  background: rgba(18, 18, 18, 0.95);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
+}
+
+.navbar-brand {
+  font-weight: 900;
+  font-size: 20px;
+  color: #e63946 !important;
+}
+
+.nav-link {
+  color: #ffffff !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #c62828 !important;
+}
+
+/* ================================
+   FORMS
+================================ */
+form {
+  background: linear-gradient(145deg, #1a1a1a, #121212);
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.8);
+  color: #f5f5f5;
+  transition: 0.3s ease;
+}
+
+form:hover {
+  transform: translateY(-3px);
+}
+
+input[type="text"],
+input[type="password"],
+select {
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 15px;
+  width: 100%;
+  outline: none;
+  background-color: #121212;
+  color: #ffffff;
+  transition: 0.2s;
+}
+
+input:focus, select:focus {
+  border-color: #e63946;
+  box-shadow: 0 0 6px rgba(230, 57, 70, 0.3);
+}
+
+/* Style all input placeholders */
+input::placeholder {
+    color: #a0a0a0; /* gray color */
+    opacity: 1; /* ensures full opacity on all browsers */
+}
+
+/* Optional: specific to your form inputs if needed */
+input.form-control::placeholder {
+    color: #a0a0a0;
+}
+/* ================================
+   BUTTONS
+================================ */
+.btn-primary {
+  background: linear-gradient(90deg, #e63946, #c62828);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(90deg, #c62828, #e63946);
+  transform: translateY(-2px);
+}
+
+.btn-success {
+  background: linear-gradient(90deg, #c62828, #e63946);
+  border: none;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  transform: translateY(-2px);
+}
+
+/* ================================
+   TABLE STYLING
+================================ */
+table {
+  background: #121212;
+  color: #f5f5f5;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.6);
+  margin-top: 20px;
+}
+
+th {
+  background-color: #e63946;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: center;
+  padding: 12px;
+}
+
+td {
+  text-align: center;
+  vertical-align: middle;
+  font-size: 15px;
+  padding: 10px;
+}
+
+tr:hover {
+  background-color: #1a1a1a;
+}
+
+/* ================================
+   CARDS / SECTIONS
+================================ */
+.card {
+  border: none;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #1a1a1a, #121212);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+  color: #ffffff;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.8);
+}
+
+.card-header {
+  background: linear-gradient(90deg, #e63946, #c62828);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* ================================
+   FOOTER
+================================ */
+footer {
+  text-align: center;
+  background-color: #121212;
+  color: #cfcfcf;
+  padding: 20px 0;
+  margin-top: 50px;
+  font-size: 14px;
+}
+
+footer a {
+  color: #e63946;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ffffff;
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeInUp 0.8s ease-in-out;
+}

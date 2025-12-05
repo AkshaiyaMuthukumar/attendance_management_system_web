@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Attendance Report</h2>
+
+<a href="{{ url_for('download_report') }}" class="btn btn-success mb-3">Download CSV</a>
+
+<table class="table table-bordered">
+<tr>
+    <th style="text-align: center;">Roll No</th>
+    <th style="text-align: center;">Name</th>
+    <th style="text-align: center;">Date</th>
+    <th style="text-align: center;">Status</th>
+</tr>
+{% for student, records in attendance_data.items() %}
+    {% for record in records %}
+    <tr>
+        <td>{{ student.roll_no }}</td>
+        <td>{{ student.name }}</td>
+        <td>{{ record.date }}</td>
+        <td>{{ record.status }}</td>
+    </tr>
+    {% endfor %}
+{% endfor %}
+</table>
+{% endblock %}

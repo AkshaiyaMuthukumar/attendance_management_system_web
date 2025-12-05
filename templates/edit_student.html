@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Edit Student</h2>
+<form method="POST">
+    <div class="row mb-3">
+        <div class="col-md-6">
+            <input type="text" name="name" class="form-control" placeholder="Student Name" value="{{ student.name }}" required>
+        </div>
+        <div class="col-md-6">
+            <input type="text" name="roll_no" class="form-control" placeholder="Roll Number" value="{{ student.roll_no }}" required>
+        </div>
+    </div>
+    <button type="submit" class="btn btn-primary">Update Student</button>
+    <a href="{{ url_for('add_student') }}" class="btn btn-secondary">Cancel</a>
+</form>
+{% endblock %}
